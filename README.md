@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+My name is Minh Anh. Even though, I am doing EE bachelor, but I have a huge passion in programming and backend development.
 <!--
 **IAmMinhAnh/IAmMinhAnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
